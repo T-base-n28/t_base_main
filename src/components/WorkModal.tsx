@@ -71,6 +71,16 @@ export default function WorkModal({
                         {t("year")}: {work.year}
                       </span>
                     </div>
+                    {work.url && (
+                      <a
+                        href={work.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent transition-opacity hover:opacity-80"
+                      >
+                        {t("visit")} →
+                      </a>
+                    )}
                   </div>
 
                   <Dialog.Description className="text-sm leading-relaxed text-foreground/90">
@@ -93,17 +103,6 @@ export default function WorkModal({
                         ))}
                       </div>
                     </div>
-                  )}
-
-                  {work.url && (
-                    <a
-                      href={work.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sm font-medium text-accent transition-opacity hover:opacity-80"
-                    >
-                      {t("visit")} →
-                    </a>
                   )}
                 </div>
 
