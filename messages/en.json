@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "works": "Works",
+    "about": "About",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "role": "Creative Developer",
+    "heading": "Giving form to ideas",
+    "lead": "From planning to design to implementation. I bring products to form end to end, attending to every detail to deliver a comfortable experience.",
+    "ctaWorks": "View Works",
+    "ctaContact": "Contact"
+  },
+  "about": {
+    "heading": "Creativity that gives form to the ideal.",
+    "body1": "Bringing the ideal to the interface. I want to deliver the image you envision as an experience you can hold in your hands. With that intent, I craft software and the web down to the finest detail.",
+    "body2": "I value both beauty and usability. Attending carefully to fine details, rendering speed, and how it feels for the people who use it, I build each project one at a time.",
+    "body3": "Frontend development, UI/UX design, and creative coding. Drawing on the knowledge I have cultivated, I carefully refine ideas into their ideal form."
+  },
+  "works": {
+    "sectionTitle": "Works",
+    "viewAll": "View all projects",
+    "listTitle": "All Works",
+    "empty": "Works are coming soon.",
+    "sortLabel": "Sort",
+    "sortNewest": "Date added (newest)",
+    "sortYear": "Year (newest)",
+    "filterLabel": "Category",
+    "filterAll": "All"
+  },
+  "modal": {
+    "tech": "Tech stack",
+    "category": "Category",
+    "year": "Year",
+    "visit": "Visit site",
+    "close": "Close"
+  },
+  "contact": {
+    "heading": "Let's start with a conversation",
+    "body": "Whether it's an ongoing project or just a vague idea, you're more than welcome. Feel free to send me a message.",
+    "email": "tbase.n28@gmail.com",
+    "name": "Name",
+    "emailField": "Email",
+    "message": "Message",
+    "submit": "Send",
+    "sending": "Sending…",
+    "success": "Your message has been sent. Thank you.",
+    "error": "Failed to send. Please try again later.",
+    "validation": "Please check your name, email, and message."
+  },
+  "footer": {
+    "copyright": "© 2026 T-base",
+    "backToTop": "Back to top"
+  }
+}
